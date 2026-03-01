@@ -27,7 +27,7 @@ App registrations \> New registration
 
 **Name**
 
-Harmony OP (Dev)
+`Harmony OP (Dev)`
 
 **Supported account types**
 
@@ -45,7 +45,7 @@ Web
 
 URL:
 
-https://cgvngawvppiartpipgkd.supabase.co/auth/v1/callback
+`https://cgvngawvppiartpipgkd.supabase.co/auth/v1/callback`
 
 Click Register.
 
@@ -76,7 +76,7 @@ New client secret
 
 Name:
 
-Supabase Auth
+`Supabase Auth`
 
 Click Add.
 
