@@ -51,6 +51,7 @@ URL:
 Click Register.
 <img width="892" height="878" alt="image" src="https://github.com/user-attachments/assets/e12f2dfc-441b-46f5-89e0-7319442c228e" />
 
+
 ------------------------------------------------------------------------
 
 ## Phase 2: Generate Credentials
@@ -86,6 +87,9 @@ IMPORTANT:
 
 Immediately copy the Client Secret Value.\
 It will not be visible again after leaving the page.
+
+<img width="1614" height="872" alt="image" src="https://github.com/user-attachments/assets/53514b93-5110-42ae-b6c5-bf327c7d8c2b" />
+
 
 ------------------------------------------------------------------------
 
