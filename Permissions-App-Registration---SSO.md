@@ -1,2 +1,3 @@
 ## Required Permissions
-<img width="1354" height="846" alt="image" src="https://github.com/user-attachments/assets/05ed00fb-747e-4251-b748-3598d6f936a3" />
+<img width="1380" height="838" alt="image" src="https://github.com/user-attachments/assets/7daa8c08-39a1-4fe3-bd1d-4683c66675de" />
+
