@@ -37,6 +37,7 @@ Accounts in any organizational directory (Multitenant)
 
 This is mandatory to allow SaaS usage across different companies.
 
+
 **Redirect URI**
 
 Platform:
@@ -48,6 +49,7 @@ URL:
 `https://cgvngawvppiartpipgkd.supabase.co/auth/v1/callback`
 
 Click Register.
+<img width="892" height="878" alt="image" src="https://github.com/user-attachments/assets/e12f2dfc-441b-46f5-89e0-7319442c228e" />
 
 ------------------------------------------------------------------------
 
