@@ -133,6 +133,9 @@ Grant admin consent for \[Your Tenant Name\]
 Confirm with Yes.
 
 All permissions must show a green checkmark.
+<img width="1606" height="721" alt="image" src="https://github.com/user-attachments/assets/d790bf6b-3f59-41c1-b62b-7485ad3fe59f" />
+
+
 
 ------------------------------------------------------------------------
 
